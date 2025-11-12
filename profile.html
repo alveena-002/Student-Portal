@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Information Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        section{
+            display:grid;
+            grid-template-columns: 2fr 1fr;
+            align-items: center;
+            margin: 20px;
+        }
+        aside img{
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid navy;
+        }
+        article{
+            flex:1;
+        }
+        h2{
+            text-align: left;
+            color: navy;
+        }
+        @media(max-width:768px){
+            section{
+                grid-template-columns: 1fr;
+                align-items: center;
+            }
+            aside img{
+                margin:20px 0 0 0;
+                width: 80%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Student Profile</h1>
+        <nav class="nav-bar">
+            <a href="index.html">Home</a>
+            <a href="profile.html">Profile</a>
+            <a href="registration.html">Registration</a>
+        </nav>
+    </header>
+    <!--Table-->
+    <main>
+        <section>
+            <article>
+                <h2>Personal Informaiton</h2>
+                <table>
+                    <tr>
+                        <th>Full Name</th><td id="profileName" >Alveena Kamal</td></tr>
+                        <tr><th>Fathers Name</th><td>Zahid Kamal Dogar</td></tr>
+                        <tr><th>Registraion No.</th><td>FA23-BCS-002</td></tr>
+                        <tr><th>Department</th><td>Computer Science</td></tr>
+                        <tr><th>Semester</th><td>5th</td></tr>
+                        <tr><th>Credit Hours</th><td id="profileCredits">3</td></tr>
+                        <tr><th>Email Address</th><td id="profileEmail">kmalalvina@gmail.com</td></tr>
+                        <tr><th>Phone No.</th><td id="profilePhone">0322-439846</td></tr>
+                        <tr><th>Address</th><td>Burewala</td></tr>
+                </table>
+            </article>
+            <!--Profile Image-->
+            <aside>
+                <img src="assets\myimg.jpg" alt="Profile Pic">
+            </aside>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 COMSATS University Islamabad | All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded",()=>{
+            const name=localStorage.getItem('profileName');
+            const email= localStorage.getItem('profileEmail');
+            const phone= localStorage.getItem('profilePhone');
+            const credits= localStorage.getItem('profileCredits');
+            if(name) document.getElementById("profileName").textContent= name;
+            if(email) document.getElementById("profileEmail").textContent= email;
+            if(phone) document.getElementById("profilePhone").textContent= phone;
+            if(credits) document.getElementById("profileCredits").textContent= credits;
+        });
+     </script>
+</body>
+</html>

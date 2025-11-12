@@ -1,0 +1,102 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:  sans-serif;
+    background-color: #f9f9f9;
+}
+header{
+    padding: 20px;
+    color: white;
+    background-color: darkblue;
+    text-align: center;
+}
+footer{
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background-color: navy;
+}
+section{
+    margin:20px;
+    padding:20px;
+    border-radius: 4px;
+}
+.nav-bar{
+    display:flex;
+    justify-content: center;
+    font-weight: bold;
+}
+.nav-bar a{
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+.nav-bar a:hover{
+    color: brown;
+}
+table{
+    margin: 20px;
+    border-collapse: collapse;
+    width: 60%;
+}
+th,td{
+    border:1px solid brown;
+    padding: 15px;
+}
+th{
+    background-color: beige;
+}
+td{
+    background-color: papayawhip;
+}
+form{
+    width:60%;
+    display: grid;
+    grid-template-columns: 20% 1fr;
+    padding: 20px;
+    margin: 30px auto;
+    background-color: cadetblue;
+    border-radius: 10px;
+    gap: 15px 25px;
+    justify-content: center;
+    align-items: center;
+}
+.formbutton{
+    grid-column: span 2;
+    background-color:cadetblue;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+button:hover{
+    background-color: darkblue;
+}
+input,select{
+    width:100%;
+    padding: 18px;
+    border-radius: 4px;
+    box-sizing: border-box;
+    border: none;
+}
+form label{
+    text-align: right;
+    font-weight: bold;
+    align-self: center;
+    color: navy;
+}
+button{
+    color:white;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    padding: 12px 25px;
+    font-weight: bold;
+    background-color: navy;
+}
+@media(max-width:800px){
+    form{
+        grid-template-columns: 1fr;
+    }
+}

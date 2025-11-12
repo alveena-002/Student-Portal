@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>Course Registration Form</h2>
+        <nav class="nav-bar">
+            <a href="index.html">Home</a>
+            <a href="profile.html">Profile</a>
+            <a href="registration.html">Registration</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <article>
+                <h2>Registratiion Guidelines</h2>
+                <p>Please read these instructions carefully before filling a registration form.</p>
+                <ul>
+                    <li>Use Your official University email Address.</li>
+                    <li>Credit Hours shouid must be between 1 and 4 per course.</li>
+                    <li>Name, Email, Password, Credit Hours, Department, Semester and Conatct Number are required.</li>
+                    <li>Semester shouid match your current department plan.</li>
+                    <li>Ensure your Personal Information is correct brefore Submitting.</li>
+                </ul>
+            </article>
+            <!--Registration Form-->
+            <h2>REGISTARTION FORM</h2>
+            <form id="registrationform">
+                <label>Full Name:</label>
+                <input type="text" id="name" placeholder="Enter your Full Name" required>
+                <label>Email:</label>
+                <input type="email" id="email" placeholder="Enter Your email address" required>
+                <label>Password:</label>
+                <input type="password" id="password" placeholder="Enter Password" required>
+                <label>Contact Number</label>
+                <input type="tel" id="phone" placeholder="Enter your Contact No." required>
+                <label>Date:</label>
+                <input type="date" placeholder="Enter Current date">
+                <label>Color:</label>
+                <input type="color" placeholder="Enter your favourite Color">
+                <label>Credit Hours:</label>
+                <input type="number" id="credits" max="4" min="1" required>
+                <label>Semester</label>
+                <input type="number" max="8" min="1" required>
+                <label>Department</label>
+                <select required>
+                <option value="">Select your Program.</option>
+                <option value="CS">Computer Science</option>
+                <option value="IT">Information Technology</option>
+                <option value="SE">Software Engineering</option>
+                </select>
+                <div class="formbutton">
+                    <button type="submit">Register</button>
+                    <button type="reset">Clear</button>
+                </div> 
+                <p id="formMessage" style="color:green ; font-weight:bold;"></p>   
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; COMSATS University Islamabad | All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
